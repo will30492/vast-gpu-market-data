@@ -4,25 +4,25 @@ Daily summaries of the [Vast.ai](https://vast.ai) GPU rental market, one row per
 
 I started publishing this because the tracker was sitting on a lot of history that I couldn't find anywhere else. Vast shows current listings, but not how prices and utilization move over weeks.
 
-Latest day: **2026-12-18** (54 days so far, starting October 26, 2026)
+Latest day: **2026-12-19** (55 days so far, starting October 26, 2026)
 
 | GPU | Avg GPUs listed | Utilization | Median price ($/GPU-hr) |
 |---|---:|---:|---:|
-| RTX 5090 | 8,667 | 81% | 0.6267 |
-| RTX 4090 | 4,726 | 74% | 0.4533 |
-| RTX 3090 | 2,616 | 78% | 0.2027 |
-| RTX 5080 | 1,832 | 68% | 0.2133 |
-| RTX 3060 | 1,212 | 74% | 0.0667 |
-| RTX 5060 Ti | 1,070 | 71% | 0.1293 |
-| RTX PRO 6000 S | 973 | 73% | 1.6 |
-| RTX PRO 6000 WS | 767 | 79% | 1.4667 |
-| RTX 5070 Ti | 673 | 70% | 0.1985 |
-| RTX PRO 6000 Max-Q | 615 | 70% | 1.3333 |
-| B300 | 518 | 49% | 9.625 |
-| A100 SXM4 | 478 | 69% | 0.952 |
-| RTX A4000 | 447 | 64% | 0.1067 |
-| B200 | 413 | 64% | 8.125 |
-| RTX 4070S | 366 | 77% | 0.1 |
+| RTX 5090 | 8,688 | 69% | 0.612 |
+| RTX 4090 | 4,712 | 57% | 0.44 |
+| RTX 3090 | 2,609 | 77% | 0.2027 |
+| RTX 5080 | 1,828 | 59% | 0.2133 |
+| RTX 3060 | 1,226 | 73% | 0.0667 |
+| RTX 5060 Ti | 1,084 | 59% | 0.128 |
+| RTX PRO 6000 S | 989 | 68% | 1.6 |
+| RTX PRO 6000 WS | 765 | 79% | 1.46 |
+| RTX 5070 Ti | 668 | 60% | 0.1941 |
+| RTX PRO 6000 Max-Q | 620 | 68% | 1.3333 |
+| B300 | 570 | 42% | 9.5 |
+| A100 SXM4 | 499 | 56% | 0.9333 |
+| RTX A4000 | 446 | 60% | 0.1067 |
+| B200 | 407 | 54% | 7.8125 |
+| RTX 4070S | 359 | 73% | 0.1 |
 
 Top 15 models by GPUs listed. The full list (100+ models) is in the CSVs.
 
